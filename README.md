@@ -3,7 +3,7 @@
 Agentscient combines a **Symfony application foundation** with an **MCP-based
 development environment** for teams of agents.
 
-**Development targets [`dev`](https://github.com/uscient/agentscient/tree/dev);
+**Development targets [`dev`](https://github.com/xormania/agentscient/tree/dev);
 `master` is the release branch.** Use `dev` when contributing or setting up a team
 to work on the product.
 
@@ -26,7 +26,7 @@ the user-facing CO session.
 From a new checkout:
 
 ```sh
-git clone --branch dev https://github.com/uscient/agentscient.git
+git clone --branch dev https://github.com/xormania/agentscient.git
 cd agentscient
 ```
 
